@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "bwg_terrain_ratio",
+  "version": "${version}",
+  "name": "BWG Terrain Ratio",
+  "description": "控制 Oh The Biomes We've Gone 地形与原版地形的生成比例。通过改写 TerraBlender 各 region 的权重实现，比例按大块区域生效。",
+  "authors": [
+    "you"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.bwgratio.BwgTerrainRatio"
+    ]
+  },
+  "mixins": [
+    "bwg_terrain_ratio.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "terrablender": ">=3.0.1.0"
+  },
+  "suggests": {
+    "biomeswevegone": "*"
+  }
+}

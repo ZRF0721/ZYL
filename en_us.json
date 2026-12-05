@@ -1,0 +1,15 @@
+{
+  "bwg_terrain_ratio.command.header": "BWG Terrain Ratio",
+  "bwg_terrain_ratio.command.summary": "Enabled: %s | Configured: %s | Actual: %s | Total weight: %s",
+  "bwg_terrain_ratio.command.yes": "yes",
+  "bwg_terrain_ratio.command.no": "no",
+  "bwg_terrain_ratio.command.inactive": "not applied yet",
+  "bwg_terrain_ratio.command.region.bwg": "[BWG]",
+  "bwg_terrain_ratio.command.region.other": "[Other]",
+  "bwg_terrain_ratio.command.region.line": "%s %s: %s -> %s (%s)",
+  "bwg_terrain_ratio.command.more": "... and %s more region(s) not shown",
+  "bwg_terrain_ratio.command.not_ready": "No weight data yet: it is computed after you enter a world and terrain is generated, or TerraBlender / BWG is missing.",
+  "bwg_terrain_ratio.command.reloaded": "Config reloaded. Newly generated chunks will use the new ratio after you create a world or re-enter it (existing chunks stay unchanged).",
+  "modmenu.nameTranslation.bwg_terrain_ratio": "BWG Terrain Ratio",
+  "modmenu.descriptionTranslation.bwg_terrain_ratio": "Controls how much of the overworld is BWG terrain versus vanilla, in large regions."
+}

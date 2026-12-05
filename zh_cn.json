@@ -1,0 +1,15 @@
+{
+  "bwg_terrain_ratio.command.header": "BWG 地形比例",
+  "bwg_terrain_ratio.command.summary": "启用: %s ｜ 配置比例: %s ｜ 实际比例: %s ｜ 总权重: %s",
+  "bwg_terrain_ratio.command.yes": "是",
+  "bwg_terrain_ratio.command.no": "否",
+  "bwg_terrain_ratio.command.inactive": "未生效",
+  "bwg_terrain_ratio.command.region.bwg": "[BWG]",
+  "bwg_terrain_ratio.command.region.other": "[其它]",
+  "bwg_terrain_ratio.command.region.line": "%s %s: %s -> %s (%s)",
+  "bwg_terrain_ratio.command.more": "…… 还有 %s 个 region 未显示",
+  "bwg_terrain_ratio.command.not_ready": "还没有权重数据：进入世界并生成地形后才会计算，也可能是没装 TerraBlender / BWG。",
+  "bwg_terrain_ratio.command.reloaded": "配置已重新读取。新建世界或重新进入世界后，新生成的区块会按新比例生成（已生成的区块不会变）。",
+  "modmenu.nameTranslation.bwg_terrain_ratio": "BWG 地形比例",
+  "modmenu.descriptionTranslation.bwg_terrain_ratio": "控制 BWG 地形与原版地形的生成比例，按大块区域生效。"
+}
