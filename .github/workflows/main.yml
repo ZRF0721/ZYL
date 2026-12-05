@@ -5,14 +5,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Unzip sources
+        run: |
+          if [ -f bwg-terrain-ratio-src.zip ]; then
+            unzip -o bwg-terrain-ratio-src.zip -d .
+          fi
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
+
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.6'
+
       - run: gradle build --stacktrace
+
+      - run: ls -lh build/libs
+
       - uses: actions/upload-artifact@v4
         with:
           name: bwg-terrain-ratio
